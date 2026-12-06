@@ -41,3 +41,7 @@ Course Code: ITEC411
 Assignment: Mid-Term Assignment No. 1
 
 I look forward to learning new skills and expanding my knowledge in the field of technology and cybersecurity.
+
+My Expectations from This Course
+
+I hope to gain practical knowledge of cybersecurity, understand how digital systems work, and develop the skills needed to identify and prevent security risks. I also want to improve my technical abilities through regular practice and learning.
